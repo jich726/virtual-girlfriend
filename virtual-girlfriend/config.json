@@ -1,0 +1,44 @@
+{
+  "live2d": {
+    "model_path": "resources/live2d/Haru/mao_pro_zh/runtime/",
+    "model_file": "mao_pro.model3.json",
+    "auto_blink": true,
+    "auto_breathe": true,
+    "eye_following": true
+  },
+  "emotion": {
+    "enabled": true,
+    "camera_id": 0,
+    "detection_fps": 15,
+    "smoothing_window": 10
+  },
+  "llm": {
+    "model_path": "resources/models/qwen2.5-7b-instruct-1m-q4_k_m.gguf",
+    "context_length": 4096,
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "n_threads": 12,
+    "n_batch": 512,
+    "use_mmap": true,
+    "f16_kv": true,
+    "numa": -1,
+    "use_api": false,
+    "api_type": "zhipu",
+    "api_key": "833eba56fd3148b88d87551b24444e16.eDalseizwCBi5jdW",
+    "api_model": "glm-4-flash",
+    "max_tokens": 256
+  },
+  "voice": {
+    "asr_enabled": true,
+    "tts_enabled": true,
+    "tts_engine": "edge-tts",
+    "whisper_model": "resources/models/ggml-base.bin",
+    "vits_model": "resources/models/vits_model.pth",
+    "sample_rate": 16000,
+    "edge_voice": "zh-CN-XiaoxiaoNeural"
+  },
+  "ui": {
+    "theme": "light",
+    "chat_history_size": 20
+  }
+}

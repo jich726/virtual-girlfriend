@@ -1,0 +1,10 @@
+^D:\DEV\VIRTUAL-GIRLFRIEND\BUILD_TEST\CMAKEFILES\B49A23052C1311C033E6549E4C2D561F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/dev/virtual-girlfriend -BD:/dev/virtual-girlfriend/build_test --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/dev/virtual-girlfriend/build_test/VirtualGirlfriend.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
